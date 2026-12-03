@@ -1,0 +1,9 @@
+.codex-cache/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+dados/
+datatran2025.zip
+datatran2025.csv
+ibge2025.xls
+POP2025_20260828.xls
